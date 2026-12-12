@@ -48,6 +48,15 @@ Players are most likely to challenge on a 3-2 count by 10%. Players are unlikely
 ![Frequency Runners](figures/README-figures/prob_runners_on.png)
 Players are most likely to challenge a pitch when there are 3 runners on base. The probability increases as the number of runners on base increases. This supports the conclusion that the context is the determining factor of a challenge. 
 
+## Modelling
+### Feature Importance
+1. Distance from Edge of Strike Zone (absolute value)
+2. Number of Strikes After Pitch
+3. Number of Balls After Pitch
+4. Inning
+5. Outs
+6. Runners On Base
+
 ## Future Work
 * Analyze the remainder of the 2026 regular season
 * Compare regular season and postseason strategies
