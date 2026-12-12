@@ -57,6 +57,9 @@ Players are most likely to challenge a pitch when there are 3 runners on base. T
 5. Outs
 6. Runners On Base
 
+### Model Success
+The best-performing model was a random forest using pitch location and context features. Other tested models were a coordinate-only regression, a distance-from-edge-only regression, a context-only regression, and a hybrid distance-from-edge and context regression, and a hybrid decision tree. Hyperparameter tuning resulted in poorer performance, but the hyperparameters were chosen on a sample, not the entire dataset. 
+
 ## Future Work
 * Analyze the remainder of the 2026 regular season
 * Compare regular season and postseason strategies
